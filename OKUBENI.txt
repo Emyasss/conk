@@ -1,0 +1,5 @@
+Cönk — web uygulaması dosyaları
+
+Bu klasördeki her şeyi (ocr klasörü dahil) GitHub deposuna yükle.
+Notların bu dosyalarda DEĞİL; cihazlarında ve OneDrive'ında durur.
+Microsoft kaydından sonra yalnızca config.js içindeki clientId satırını doldurman gerekir.
